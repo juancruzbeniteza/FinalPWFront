@@ -10,7 +10,7 @@ export class CategoriasService {
   authService = inject(AuthService);
 
   async delete(id: number): Promise<void> {
-    const response = await fetch(`'http://localhost:5186/api/categories'/${id}`, {
+    const response = await fetch(`http://localhost:5186/api/categories/${id}`, {
       method: 'DELETE',
       headers: {
         Authorization: `Bearer ${this.authService.getStoredToken()}`
@@ -21,7 +21,7 @@ export class CategoriasService {
   }
 
   async guardar(id: number | null, nombre: string): Promise<Categoria> {
-    const response = await fetch(id ? `'http://localhost:5186/api/categories'/${id}` : 'http://localhost:5186/api/categories', {
+    const response = await fetch(id ? `http://localhost:5186/api/categories/${id}` : 'http://localhost:5186/api/categories', {
       method: id ? 'PUT' : 'POST',
       headers: {
         'Content-Type': 'application/json',
