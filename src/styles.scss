@@ -1,3 +1,17 @@
+:root {
+  --color-primary: #0f766e;
+  --color-danger: #b91c1c;
+  --color-surface: #f0fdfa;
+  --color-muted: #64748b;
+  --color-success: #15803d;
+  --color-disabled: #94a3b8;
+  --color-on-primary: #fff;
+  --color-card: #fff;
+  --color-border: #99f6e4;
+  --color-primary-hover: #115e59;
+  --color-danger-hover: #991b1b;
+}
+
 .mensaje {
-  color: red;
+  color: var(--color-danger);
 }

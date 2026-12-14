@@ -30,10 +30,10 @@ li {
 button {
   margin-top: 12px;
   padding: 10px;
-  background: #2563eb;
-  color: white;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 .eliminar {
-  background: #dc2626;
+  background: var(--color-danger);
 }

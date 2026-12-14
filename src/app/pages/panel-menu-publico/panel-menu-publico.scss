@@ -3,11 +3,11 @@
   max-width: 600px;
   margin: 50px auto;
   padding: 20px;
-  background: #f8fafc;
+  background: var(--color-surface);
 }
 
 h1, h2 {
-  color: #2563eb;
+  color: var(--color-primary);
 }
 
 .filtros {
@@ -33,19 +33,19 @@ p {
 }
 
 del {
-  color: #888;
+  color: var(--color-muted);
 }
 
 .descuento {
-  color: green;
+  color: var(--color-success);
 }
 
 .happyHour {
-  color: #2563eb;
+  color: var(--color-primary);
 }
 
 button {
   padding: 10px;
-  background: #2563eb;
-  color: white;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
 }

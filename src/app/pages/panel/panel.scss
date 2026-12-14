@@ -3,6 +3,17 @@
   max-width: 400px;
   margin: 50px auto;
   padding: 20px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+h1 {
+  color: var(--color-primary);
+}
+
+p {
+  color: var(--color-muted);
 }
 
 .actions {
@@ -13,11 +24,28 @@
 
   button {
     padding: 12px;
-    background: #2563eb;
-    color: white;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 160ms ease;
+
+    &:hover:not(:last-child) {
+      background: var(--color-primary-hover);
+    }
 
     &:last-child {
-      background: #dc2626;
+      background: var(--color-danger);
+
+      &:hover {
+        background: var(--color-danger-hover);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary-hover);
+      outline-offset: 2px;
     }
   }
 }
